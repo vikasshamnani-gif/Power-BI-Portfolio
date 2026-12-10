@@ -95,8 +95,11 @@ Before publishing this repository publicly:
 - A video walkthrough is intentionally not included yet.
 - The PDF/project report and screenshots should be finalised after the page-by-page review.
 
-- ## Dashboard Preview
+- 
+## Dashboard Preview
 
 ### 1. Sales Analysis
 
-![Sales Analysis Dashboard](Customer-Sales-Analysis/assets/screenshots/01-Sales-Analysis.png)
+![Sales Analysis Dashboard](Customer%20Sales%20Analysis/Assets/Screenshots/01-Sales-Analysis.png)
+
+
