@@ -99,4 +99,4 @@ Before publishing this repository publicly:
 
 ### 1. Sales Analysis
 
-![Sales Analysis Dashboard](assets/screenshots/01-Sales-Analysis.png)
+![Sales Analysis Dashboard](Customer-Sales-Analysis/assets/screenshots/01-Sales-Analysis.png)
