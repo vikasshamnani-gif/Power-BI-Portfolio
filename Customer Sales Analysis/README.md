@@ -102,32 +102,32 @@ Before publishing this repository publicly:
 ### 1. Sales Analysis
 Overview of sales performance, KPIs and cumulative sales trends.
 
-![Sales Analysis](Customer%20Sales%20Analysis/Assets/Screenshots/01-Sales-Analysis.png)
+![Sales Analysis](Assets/Screenshots/01-Sales-Analysis.png)
 
 ### 2. Product Details
 Detailed analysis of product-level sales and customer metrics.
 
-![Product Details](Customer%20Sales%20Analysis/Assets/Screenshots/02-Product-Details.png)
+![Product Details](Assets/Screenshots/02-Product-Details.png)
 
 ### 3. Product Performance
 Visual analysis of product performance.
 
-![Product Performance](Customer%20Sales%20Analysis/Assets/Screenshots/03-Product-Performance.png)
+![Product Performance](Assets/Screenshots/03-Product-Performance.png)
 
 ### 4. Forecast
 Sales forecasting and trend analysis.
 
-![Forecast](Customer%20Sales%20Analysis/Assets/Screenshots/04-Forecast.png)
+![Forecast](Assets/Screenshots/04-Forecast.png)
 
 ### 5. Key Influencers
 Analysis of factors influencing the selected outcome.
 
-![Key Influencers](Customer%20Sales%20Analysis/Assets/Screenshots/05-Key-Influencers.png)
+![Key Influencers](Assets/Screenshots/05-Key-Influencers.png)
 
 ### 6. Decomposition Tree
 Breakdown of sales across different dimensions.
 
-![Decomposition Tree](Customer%20Sales%20Analysis/Assets/Screenshots/06-Decomposition-Tree.png)
+![Decomposition Tree](Assets/Screenshots/06-Decomposition-Tree.png)
 
 
 
