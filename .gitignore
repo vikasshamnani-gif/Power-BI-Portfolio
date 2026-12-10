@@ -1,0 +1,11 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+~$*
+
+# Keep Power BI source PBIX files tracked intentionally after privacy review.

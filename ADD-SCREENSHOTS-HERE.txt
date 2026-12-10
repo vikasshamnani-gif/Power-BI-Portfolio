@@ -1,0 +1,1 @@
+Add reviewed, privacy-safe PNG/JPG exports of your Power BI report pages to this folder.
