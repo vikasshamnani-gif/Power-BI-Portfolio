@@ -23,6 +23,15 @@ A multi-page Power BI project exploring sales performance across customers, prod
 
 **[Download Power BI Report](Customer%20Sales%20Analysis/Customer-Sales-Analysis.pbix)**
 
+## 2. Employee Performance & Workforce Analytics
+
+An interactive Power BI dashboard exploring employee performance, workforce metrics, top and bottom performers, and AI-powered insights.
+
+- **Tools:** Microsoft Power BI
+- **Report pages:** Key Data Points & Employee Performance, Top and Bottom Items, AI Visuals
+- [View Project](Employee-Performance-Workforce-Analytics/README.md)
+- [Power BI File](Employee-Performance-Workforce-Analytics/Employee-Performance-Workforce-Analytics.pbix)
+
 ## Tools & Skills
 
 - Microsoft Power BI
