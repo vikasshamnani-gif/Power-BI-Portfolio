@@ -63,6 +63,15 @@ Employee-Performance-Workforce-Analytics/
 - Comparing top- and bottom-performing categories.
 - Exploring AI-powered analytical features in Power BI.
 
-## 7. Disclaimer
+## 7. Project Documentation
+
+Detailed documentation is available in the `Docs` folder:
+
+1. [Project Documentation](Docs/Project-Documentation.md)
+2. [Data Model and Fields](Docs/Data-Model-and-Fields.md)
+3. [Report Design and Visualisations](Docs/Report-Design-and-Visuals.md)
+4. [DAX Measures and Calculations](Docs/DAX-Measures-and-Calculations.md)
+
+## 8. Disclaimer
 
 This project is intended for educational and portfolio purposes. Any employee-related or personally identifiable information should be anonymised before public distribution.
